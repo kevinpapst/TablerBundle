@@ -80,7 +80,7 @@
 
     <{{ type|raw }}
         class="{{ classesStr }}"
-        {% if _imageUrl %}style="background-image: url({{ _imageUrl }})"{% endif %}
+        {% if _imageUrl %}style="background-image: url({{ _imageUrl|e('css') }})"{% endif %}
         {% if _href %}href="{{ _href }}"{% endif %}
         {{ utils.attr_to_html(_attr) }}
     >
