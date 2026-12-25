@@ -8,115 +8,115 @@
       </trans-unit>
       <trans-unit id="PboiWu0" resname="Toggle visibility">
         <source>Toggle visibility</source>
-        <target>Sichtbarkeit umschalten</target>
+        <target state="translated">Sichtbarkeit umschalten</target>
       </trans-unit>
       <trans-unit id="KpL2_.m" resname="Remember Me">
         <source>Remember Me</source>
-        <target>Dauerhaft anmelden</target>
+        <target state="translated">Dauerhaft anmelden</target>
       </trans-unit>
       <trans-unit id="8FGIkAR" resname="Sign in to start your session">
-        <source>Sign in to start your session</source>
-        <target>Anmelden</target>
+        <source>Login</source>
+        <target state="translated">Anmelden</target>
       </trans-unit>
       <trans-unit id="vMC8yRQ" resname="Sign In">
-        <source>Sign In</source>
-        <target>Anmelden</target>
+        <source>Log in</source>
+        <target state="translated">Anmelden</target>
       </trans-unit>
       <trans-unit id="SPDT05f" resname="Sign out">
-        <source>Sign out</source>
-        <target>Abmelden</target>
+        <source>Log out</source>
+        <target state="translated">Abmelden</target>
       </trans-unit>
       <trans-unit id="u3I07BJ" resname="Register">
         <source>Register</source>
-        <target>Registrieren</target>
+        <target state="translated">Registrieren</target>
       </trans-unit>
       <trans-unit id="1pajW90" resname="Profile">
         <source>Profile</source>
-        <target>Dein Profil</target>
+        <target state="translated">Dein Profil</target>
       </trans-unit>
       <trans-unit id="DX2c6C2" resname="Member since %date%">
         <source>Member since %date%</source>
-        <target>Mitglied seit %date%</target>
+        <target state="translated">Mitglied seit %date%</target>
       </trans-unit>
       <trans-unit id="47ienTP" resname="Username">
         <source>Username</source>
-        <target>Benutzername</target>
+        <target state="translated">Benutzername</target>
       </trans-unit>
       <trans-unit id="6.zSWXT" resname="Username or email address">
         <source>Username or email address</source>
-        <target>Benutzername oder E-Mail-Adresse</target>
+        <target state="translated">Benutzername oder E-Mail-Adresse</target>
       </trans-unit>
       <trans-unit id="588_9PF" resname="Password">
         <source>Password</source>
-        <target>Passwort</target>
+        <target state="translated">Passwort</target>
       </trans-unit>
       <trans-unit id="nQDUTyy" resname="Show homepage">
         <source>Show homepage</source>
-        <target>Zur Startseite</target>
+        <target state="translated">Zur Startseite</target>
       </trans-unit>
       <trans-unit id="PjgG.xc" resname="Back to login">
         <source>Back to login</source>
-        <target>Zurück zur Anmeldung</target>
+        <target state="translated">Zurück zur Anmeldung</target>
       </trans-unit>
       <trans-unit id="WfpDeb4" resname="Reset your password">
         <source>Reset your password</source>
-        <target>Passwort zurücksetzen</target>
+        <target state="translated">Passwort zurücksetzen</target>
       </trans-unit>
       <trans-unit id="YOlNDxu" resname="I forgot my password">
         <source>I forgot my password</source>
-        <target>Passwort vergessen</target>
+        <target state="translated">Passwort vergessen</target>
       </trans-unit>
       <trans-unit id="D3_ygfb" resname="Register a new account">
         <source>Register a new account</source>
-        <target>Neuen Benutzer registrieren</target>
+        <target state="translated">Neuen Benutzer registrieren</target>
       </trans-unit>
       <trans-unit id="MKZCFur" resname="View all">
         <source>View all</source>
-        <target>Alle anzeigen</target>
+        <target state="translated">Alle anzeigen</target>
       </trans-unit>
       <trans-unit id="cXVRejc" resname="or">
         <source>or</source>
-        <target>oder</target>
+        <target state="translated">oder</target>
       </trans-unit>
       <trans-unit id="hSzABam" resname="You have %count% notifications">
-        <source>You have %count% notifications</source>
-        <target>Du hast 1 Benachrichtigung|Du hast %count% Benachrichtigungen</target>
+        <source>You have 1 notification|You have %count% notifications</source>
+        <target state="translated">Du hast 1 Benachrichtigung|Du hast %count% Benachrichtigungen</target>
       </trans-unit>
       <trans-unit id="WNPKqNj" resname="You have %count% messages">
         <source>You have %count% messages</source>
-        <target>Du hast 1 Nachricht|Du hast %count% Nachrichten</target>
+        <target state="translated">Du hast 1 Nachricht|Du hast %count% Nachrichten</target>
       </trans-unit>
       <trans-unit id="ZnUEpF." resname="You have %count% tasks">
-        <source>You have %count% tasks</source>
-        <target>Du hast 1 Aufgabe|Du hast %count% Aufgaben</target>
+        <source>You have 1 task|You have %count% tasks</source>
+        <target state="translated">Du hast 1 Aufgabe|Du hast %count% Aufgaben</target>
       </trans-unit>
       <trans-unit id="1bPaXpN" resname="%progress%% Complete">
         <source>%progress%% Complete</source>
-        <target>%progress%% erledigt</target>
+        <target state="translated">%progress%% erledigt</target>
       </trans-unit>
       <trans-unit id="KLIuHvt" resname="This is a mandatory field">
         <source>This is a mandatory field</source>
-        <target>Dies ist ein Pflichtfeld</target>
+        <target state="translated">Dies ist ein Pflichtfeld</target>
       </trans-unit>
       <trans-unit id="B.ZozIs" resname="registration.confirmed">
         <source>registration.confirmed</source>
-        <target>Glückwunsch %username%, Ihr Benutzerkonto ist jetzt bestätigt.</target>
+        <target state="translated">Glückwunsch %username%, Ihr Benutzerkonto ist jetzt bestätigt.</target>
       </trans-unit>
       <trans-unit id="fZ63rLE" resname="Close">
         <source>Close</source>
-        <target>Schließen</target>
+        <target state="translated">Schließen</target>
       </trans-unit>
       <trans-unit id="7ECoiEP" resname="Take me home">
         <source>Take me home</source>
-        <target>Zurück zum Anfang</target>
+        <target state="translated">Zurück zum Anfang</target>
       </trans-unit>
       <trans-unit id="rtYKRSj" resname="http_error.title">
         <source>http_error.title</source>
-        <target>Fehler</target>
+        <target state="translated">Fehler</target>
       </trans-unit>
       <trans-unit id="e3w.2Rf" resname="http_error.description">
         <source>http_error.description</source>
-        <target>Etwas läuft falsch</target>
+        <target state="translated">Etwas läuft falsch</target>
       </trans-unit>
       <trans-unit id="ru5FEGk" resname="http_error.suggestion" xml:space="preserve">
         <source>http_error.suggestion</source>
@@ -124,7 +124,7 @@
       </trans-unit>
       <trans-unit id="_W1eNz2" resname="http_error_404.description">
         <source>http_error_404.description</source>
-        <target>Seite wurde nicht gefunden</target>
+        <target state="translated">Seite wurde nicht gefunden</target>
       </trans-unit>
       <trans-unit id="MWNS5dg" resname="http_error_404.suggestion" xml:space="preserve">
         <source>http_error_404.suggestion</source>
@@ -132,7 +132,7 @@
       </trans-unit>
       <trans-unit id="Qn5rwdU" resname="http_error_403.description">
         <source>http_error_403.description</source>
-        <target>Seite ist geschützt</target>
+        <target state="translated">Seite ist geschützt</target>
       </trans-unit>
       <trans-unit id="zDeeh7L" resname="http_error_403.suggestion" xml:space="preserve">
         <source>http_error_403.suggestion</source>
@@ -140,23 +140,23 @@
       </trans-unit>
       <trans-unit id="F35zef" resname="Previous">
         <source>Previous</source>
-        <target>Zurück</target>
+        <target state="translated">Zurück</target>
       </trans-unit>
       <trans-unit id="68zefF" resname="Next">
         <source>Next</source>
-        <target>Weiter</target>
+        <target state="translated">Weiter</target>
       </trans-unit>
       <trans-unit id="465zeJ" resname="Show notifications">
         <source>Show notifications</source>
-        <target>Zeige Benachrichtigungen</target>
+        <target state="translated">Zeige Benachrichtigungen</target>
       </trans-unit>
       <trans-unit id="F5Dfzd" resname="You have no notification">
         <source>You have no notification</source>
-        <target>Es gibt keine Benachrichtigungen</target>
+        <target state="translated">Es gibt keine Benachrichtigungen</target>
       </trans-unit>
       <trans-unit id="Pf48Zd" resname="And %count% more…">
         <source>And %count% more…</source>
-        <target>Und %count% weitere…</target>
+        <target state="translated">Und %count% weitere…</target>
       </trans-unit>
       <trans-unit id=".4BZ3Gd" resname="Actions" xml:space="preserve">
         <source>Actions</source>
@@ -168,11 +168,11 @@
       </trans-unit>
       <trans-unit id="auqmpT0" resname="Show password">
         <source>Show password</source>
-        <target>Passwort anzeigen</target>
+        <target state="translated">Passwort anzeigen</target>
       </trans-unit>
       <trans-unit id="pgpWxYS" resname="Hide password">
         <source>Hide password</source>
-        <target>Passwort verstecken</target>
+        <target state="translated">Passwort verstecken</target>
       </trans-unit>
     </body>
   </file>

@@ -11,20 +11,20 @@
         <target state="translated">Onthoud mij</target>
       </trans-unit>
       <trans-unit id="8FGIkAR" resname="Sign in to start your session">
-        <source>Sign in to start your session</source>
+        <source>Login</source>
         <target state="translated">Log in om uw sessie te starten</target>
       </trans-unit>
       <trans-unit id="vMC8yRQ" resname="Sign In">
-        <source>Sign In</source>
+        <source>Log in</source>
         <target state="translated">Inloggen</target>
       </trans-unit>
       <trans-unit id="SPDT05f" resname="Sign out">
-        <source>Sign out</source>
+        <source>Log out</source>
         <target state="translated">Uitloggen</target>
       </trans-unit>
       <trans-unit id="u3I07BJ" resname="Register">
         <source>Register</source>
-        <target>Registreer</target>
+        <target state="translated">Registreer</target>
       </trans-unit>
       <trans-unit id="1pajW90" resname="Profile" xml:space="preserve">
         <source>Profile</source>
@@ -40,7 +40,7 @@
       </trans-unit>
       <trans-unit id="6.zSWXT" resname="Username or email address">
         <source>Username or email address</source>
-        <target>Gebruikersnaam of e-mailadres</target>
+        <target state="translated">Gebruikersnaam of e-mailadres</target>
       </trans-unit>
       <trans-unit id="588_9PF" resname="Password">
         <source>Password</source>
@@ -71,16 +71,16 @@
         <target state="translated">Bekijk alles</target>
       </trans-unit>
       <trans-unit id="hSzABam" resname="You have %count% notifications">
-        <source>You have %count% notifications</source>
+        <source>You have 1 notification|You have %count% notifications</source>
         <target state="translated">Je hebt 1 melding|Je hebt %count% meldingen</target>
       </trans-unit>
       <trans-unit id="WNPKqNj" resname="You have %count% messages">
         <source>You have %count% messages</source>
-        <target>Je hebt 1 bericht|Je hebt %count% berichten</target>
+        <target state="translated">Je hebt 1 bericht|Je hebt %count% berichten</target>
       </trans-unit>
       <trans-unit id="ZnUEpF." resname="You have %count% tasks">
-        <source>You have %count% tasks</source>
-        <target>Je hebt 1 taak|Je hebt %count% taken</target>
+        <source>You have 1 task|You have %count% tasks</source>
+        <target state="translated">Je hebt 1 taak|Je hebt %count% taken</target>
       </trans-unit>
       <trans-unit id="1bPaXpN" resname="%progress%% Complete">
         <source>%progress%% Complete</source>
@@ -92,11 +92,11 @@
       </trans-unit>
       <trans-unit id="B.ZozIs" resname="registration.confirmed">
         <source>registration.confirmed</source>
-        <target>Gefeliciteerd %username%, uw account is nu geactiveerd.</target>
+        <target state="translated">Gefeliciteerd %username%, uw account is nu geactiveerd.</target>
       </trans-unit>
       <trans-unit id="rtYKRSj" resname="http_error.title">
         <source>http_error.title</source>
-        <target>Fout</target>
+        <target state="translated">Fout</target>
       </trans-unit>
       <trans-unit id="e3w.2Rf" resname="http_error.description" xml:space="preserve" approved="no">
         <source>http_error.description</source>
@@ -104,7 +104,7 @@
       </trans-unit>
       <trans-unit id="ru5FEGk" resname="http_error.suggestion">
         <source>http_error.suggestion</source>
-        <target>Een kritieke fout trad op. Probeer alstublieft opnieuw. Mogelijk vond u een software probleem. Neem contact op met uw administrator wanneer het probleem zich blijft voortdoen.</target>
+        <target state="translated">Een kritieke fout trad op. Probeer alstublieft opnieuw. Mogelijk vond u een software probleem. Neem contact op met uw administrator wanneer het probleem zich blijft voortdoen.</target>
       </trans-unit>
       <trans-unit id="_W1eNz2" resname="http_error_404.description" xml:space="preserve" approved="no">
         <source>http_error_404.description</source>
@@ -112,15 +112,15 @@
       </trans-unit>
       <trans-unit id="MWNS5dg" resname="http_error_404.suggestion">
         <source>http_error_404.suggestion</source>
-        <target>We konden de pagina die u zocht niet vinden. Keer alstublieft terug naar het overzicht en begin opnieuw.</target>
+        <target state="translated">We konden de pagina die u zocht niet vinden. Keer alstublieft terug naar het overzicht en begin opnieuw.</target>
       </trans-unit>
       <trans-unit id="Qn5rwdU" resname="http_error_403.description">
         <source>http_error_403.description</source>
-        <target>Deze pagina is niet toegankelijk</target>
+        <target state="translated">Deze pagina is niet toegankelijk</target>
       </trans-unit>
       <trans-unit id="zDeeh7L" resname="http_error_403.suggestion">
         <source>http_error_403.suggestion</source>
-        <target>Het spijt ons maar u heeft onvoldoende rechten om deze pagina te zien. Spreek met uw beheerder als u denkt dat dit een vergissing is.</target>
+        <target state="translated">Het spijt ons maar u heeft onvoldoende rechten om deze pagina te zien. Spreek met uw beheerder als u denkt dat dit een vergissing is.</target>
       </trans-unit>
       <trans-unit id="465zeJ" resname="Show notifications" xml:space="preserve" approved="no">
         <source>Show notifications</source>

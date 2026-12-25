@@ -8,31 +8,31 @@
       </trans-unit>
       <trans-unit id="KpL2_.m" resname="Remember Me">
         <source>Remember Me</source>
-        <target>Recuérdame</target>
+        <target state="translated">Recuérdame</target>
       </trans-unit>
       <trans-unit id="8FGIkAR" resname="Sign in to start your session">
-        <source>Sign in to start your session</source>
-        <target>Iniciar sesión</target>
+        <source>Login</source>
+        <target state="translated">Iniciar sesión</target>
       </trans-unit>
       <trans-unit id="vMC8yRQ" resname="Sign In">
-        <source>Sign In</source>
-        <target>Iniciar sesión</target>
+        <source>Log in</source>
+        <target state="translated">Iniciar sesión</target>
       </trans-unit>
       <trans-unit id="SPDT05f" resname="Sign out">
-        <source>Sign out</source>
-        <target>Cerrar sesión</target>
+        <source>Log out</source>
+        <target state="translated">Cerrar sesión</target>
       </trans-unit>
       <trans-unit id="u3I07BJ" resname="Register">
         <source>Register</source>
-        <target>Registrar</target>
+        <target state="translated">Registrar</target>
       </trans-unit>
       <trans-unit id="1pajW90" resname="Profile">
         <source>Profile</source>
-        <target>Tu perfil</target>
+        <target state="translated">Tu perfil</target>
       </trans-unit>
       <trans-unit id="DX2c6C2" resname="Member since %date%">
         <source>Member since %date%</source>
-        <target>Miembro desde %date%</target>
+        <target state="translated">Miembro desde %date%</target>
       </trans-unit>
       <trans-unit id="47ienTP" resname="Username" xml:space="preserve">
         <source>Username</source>
@@ -44,11 +44,11 @@
       </trans-unit>
       <trans-unit id="588_9PF" resname="Password">
         <source>Password</source>
-        <target>Contraseña</target>
+        <target state="translated">Contraseña</target>
       </trans-unit>
       <trans-unit id="nQDUTyy" resname="Show homepage">
         <source>Show homepage</source>
-        <target>Mostrar página de inicio</target>
+        <target state="translated">Mostrar página de inicio</target>
       </trans-unit>
       <trans-unit id="PjgG.xc" resname="Back to login" xml:space="preserve">
         <source>Back to login</source>
@@ -68,7 +68,7 @@
       </trans-unit>
       <trans-unit id="MKZCFur" resname="View all">
         <source>View all</source>
-        <target>Ver todo</target>
+        <target state="translated">Ver todo</target>
       </trans-unit>
       <trans-unit id="hSzABam" resname="You have %count% notifications" xml:space="preserve">
         <source>You have 1 notification|You have %count% notifications</source>
@@ -88,7 +88,7 @@
       </trans-unit>
       <trans-unit id="KLIuHvt" resname="This is a mandatory field">
         <source>This is a mandatory field</source>
-        <target>Este es un campo obligatorio</target>
+        <target state="translated">Este es un campo obligatorio</target>
       </trans-unit>
       <trans-unit id="B.ZozIs" resname="registration.confirmed" xml:space="preserve">
         <source>registration.confirmed</source>
@@ -96,7 +96,7 @@
       </trans-unit>
       <trans-unit id="rtYKRSj" resname="http_error.title">
         <source>http_error.title</source>
-        <target>Error</target>
+        <target state="translated">Error</target>
       </trans-unit>
       <trans-unit id="e3w.2Rf" resname="http_error.description" xml:space="preserve">
         <source>http_error.description</source>
@@ -112,15 +112,15 @@
       </trans-unit>
       <trans-unit id="MWNS5dg" resname="http_error_404.suggestion">
         <source>http_error_404.suggestion</source>
-        <target>No encontramos lo que buscaba. Pero, puede volver al panel principal e intentar de nuevo.</target>
+        <target state="translated">No encontramos lo que buscaba. Pero, puede volver al panel principal e intentar de nuevo.</target>
       </trans-unit>
       <trans-unit id="Qn5rwdU" resname="http_error_403.description">
         <source>http_error_403.description</source>
-        <target>La página está restringida</target>
+        <target state="translated">La página está restringida</target>
       </trans-unit>
       <trans-unit id="zDeeh7L" resname="http_error_403.suggestion">
         <source>http_error_403.suggestion</source>
-        <target>No tiene permisos suficientes para acceder a esta página. Hable con el personal administrativo si considera que esto se debe a un error.</target>
+        <target state="translated">No tiene permisos suficientes para acceder a esta página. Hable con el personal administrativo si considera que esto se debe a un error.</target>
       </trans-unit>
       <trans-unit id="PboiWu0" resname="Toggle visibility" xml:space="preserve" approved="no">
         <source>Toggle visibility</source>
