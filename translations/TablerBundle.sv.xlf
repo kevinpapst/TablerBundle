@@ -11,11 +11,11 @@
         <target state="translated">Kom ihåg mig</target>
       </trans-unit>
       <trans-unit id="8FGIkAR" resname="Sign in to start your session">
-        <source>Sign in to start your session</source>
+        <source>Login</source>
         <target state="translated">Logga in</target>
       </trans-unit>
       <trans-unit id="vMC8yRQ" resname="Sign In">
-        <source>Sign In</source>
+        <source>Log in</source>
         <target state="translated">Logga in</target>
       </trans-unit>
       <trans-unit id="SPDT05f" resname="Sign out" xml:space="preserve">
@@ -24,7 +24,7 @@
       </trans-unit>
       <trans-unit id="u3I07BJ" resname="Register">
         <source>Register</source>
-        <target>Registrera</target>
+        <target state="translated">Registrera</target>
       </trans-unit>
       <trans-unit id="1pajW90" resname="Profile">
         <source>Profile</source>
@@ -40,7 +40,7 @@
       </trans-unit>
       <trans-unit id="6.zSWXT" resname="Username or email address">
         <source>Username or email address</source>
-        <target>Användarnamn eller epost-adress</target>
+        <target state="translated">Användarnamn eller epost-adress</target>
       </trans-unit>
       <trans-unit id="588_9PF" resname="Password">
         <source>Password</source>
@@ -79,7 +79,7 @@
         <target state="translated">Du har 1 meddelande|Du har %count% meddelanden</target>
       </trans-unit>
       <trans-unit id="ZnUEpF." resname="You have %count% tasks" xml:space="preserve">
-        <source>You have %count% tasks</source>
+        <source>You have 1 task|You have %count% tasks</source>
         <target state="translated">Du har 1 uppgift|Du har %count% uppgifter</target>
       </trans-unit>
       <trans-unit id="1bPaXpN" resname="%progress%% Complete" xml:space="preserve">
@@ -92,7 +92,7 @@
       </trans-unit>
       <trans-unit id="B.ZozIs" resname="registration.confirmed">
         <source>registration.confirmed</source>
-        <target>Grattis %username%, ditt konto är nu aktiverat.</target>
+        <target state="translated">Grattis %username%, ditt konto är nu aktiverat.</target>
       </trans-unit>
       <trans-unit id="rtYKRSj" resname="http_error.title">
         <source>http_error.title</source>

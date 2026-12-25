@@ -15,7 +15,7 @@
         <target state="translated">Перемикання видимості</target>
       </trans-unit>
       <trans-unit id="vMC8yRQ" resname="Sign In" xml:space="preserve" approved="no">
-        <source>Sign In</source>
+        <source>Log in</source>
         <target state="translated">Увійти</target>
       </trans-unit>
       <trans-unit id="D3_ygfb" resname="Register a new account" xml:space="preserve" approved="no">
@@ -43,7 +43,7 @@
         <target state="translated">Вхід</target>
       </trans-unit>
       <trans-unit id="SPDT05f" resname="Sign out" xml:space="preserve" approved="no">
-        <source>Sign out</source>
+        <source>Log out</source>
         <target state="translated">Вийти</target>
       </trans-unit>
       <trans-unit id="1pajW90" resname="Profile" xml:space="preserve" approved="no">
@@ -91,7 +91,7 @@
         <target state="translated">У вас 1 повідомлення|У вас %count% повідомлень</target>
       </trans-unit>
       <trans-unit id="ZnUEpF." resname="You have %count% tasks" xml:space="preserve" approved="no">
-        <source>You have %count% tasks</source>
+        <source>You have 1 task|You have %count% tasks</source>
         <target state="translated">У вас 1 завдання|У вас %count% завдань</target>
       </trans-unit>
       <trans-unit id="1bPaXpN" resname="%progress%% Complete" xml:space="preserve" approved="no">
