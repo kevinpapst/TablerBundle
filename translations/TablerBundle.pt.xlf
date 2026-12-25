@@ -36,15 +36,15 @@
       </trans-unit>
       <trans-unit id="47ienTP" resname="Username">
         <source>Username</source>
-        <target>Usuário</target>
+        <target state="translated">Nome do utilizador</target>
       </trans-unit>
       <trans-unit id="6.zSWXT" resname="Username or email address">
         <source>Username or email address</source>
-        <target>Usuário ou email</target>
+        <target state="translated">Nome do utilizador ou email</target>
       </trans-unit>
       <trans-unit id="588_9PF" resname="Password">
         <source>Password</source>
-        <target>Senha</target>
+        <target state="translated">Palavra-passe</target>
       </trans-unit>
       <trans-unit id="nQDUTyy" resname="Show homepage">
         <source>Show homepage</source>
@@ -56,11 +56,11 @@
       </trans-unit>
       <trans-unit id="WfpDeb4" resname="Reset your password">
         <source>Reset your password</source>
-        <target>Resetar sua senha</target>
+        <target state="translated">Resetar a sua palavra-passe</target>
       </trans-unit>
       <trans-unit id="YOlNDxu" resname="I forgot my password">
         <source>I forgot my password</source>
-        <target>Esqueci minha senha</target>
+        <target state="translated">Esqueci-me da minha palavra-passe</target>
       </trans-unit>
       <trans-unit id="D3_ygfb" resname="Register a new account">
         <source>Register a new account</source>
@@ -165,6 +165,14 @@
       <trans-unit id="QD4LaO1" resname="Open personal menu" xml:space="preserve" approved="no">
         <source>Open personal menu</source>
         <target state="translated">Abrir menu pessoal</target>
+      </trans-unit>
+      <trans-unit id="auqmpT0" resname="Show password">
+        <source>Show password</source>
+        <target state="translated">Mostrar a palavra-passe</target>
+      </trans-unit>
+      <trans-unit id="pgpWxYS" resname="Hide password">
+        <source>Hide password</source>
+        <target state="translated">Ocultar a palavra-passe</target>
       </trans-unit>
     </body>
   </file>
