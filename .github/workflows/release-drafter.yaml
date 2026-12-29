@@ -4,9 +4,14 @@ on:
     push:
         branches:
             - main
+    workflow_dispatch:
 
-permissions:
-    contents: read
+
+concurrency:
+    group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+    cancel-in-progress: true
+
+permissions: {}
 
 jobs:
     correct_repository:
@@ -25,6 +30,6 @@ jobs:
         needs: correct_repository
         runs-on: ubuntu-latest
         steps:
-            - uses: release-drafter/release-drafter@v5
+            - uses: release-drafter/release-drafter@v8
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
