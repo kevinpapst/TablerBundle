@@ -26,7 +26,7 @@ tabler:
         user_menu_condensed: true
         # url to your company logo. without protocol the asset() helper will be used
         logo_url: ~
-        # slate, gray, zinc, neutral, stone
+        # slate, gray, zinc, neutral, stone, mist
         theme_base: "gray"
         # 0, 0.5, 1, 1.5, 2 | radius in pixels * 4
         theme_radius: 1

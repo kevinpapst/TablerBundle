@@ -16,7 +16,7 @@
     {% set _attr = options.attr ?? {} %}
 
     <span
-        class="status bg-{{ _color }} {% if not _lite %} text-{{ _color}}-fg{% endif %} {{ _extraClass }}"
+        class="status status-{{ _color }} {% if _lite %} status-lite{% endif %} {{ _extraClass }}"
         {{ utils.attr_to_html(_attr) }}
     >
         {% if _withDot %}

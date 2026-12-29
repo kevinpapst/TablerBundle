@@ -68,7 +68,7 @@ class ContextHelper extends \ArrayObject
 
     public function setThemeBase(string $base): void
     {
-        if (!\in_array($base, ['slate', 'gray', 'zinc', 'neutral', 'stone'], true)) {
+        if (!\in_array($base, ['slate', 'gray', 'zinc', 'neutral', 'stone', 'mist'], true)) {
             throw new \InvalidArgumentException('Not supported value for "theme_base" option.');
         }
         $this->setOption('theme_base', $base);

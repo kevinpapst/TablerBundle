@@ -48,6 +48,8 @@ class ContextHelperTest extends TestCase
 
         $context->setThemeBase('zinc');
         self::assertEquals('zinc', $context->getThemeBase());
+        $context->setThemeBase('mist');
+        self::assertEquals('mist', $context->getThemeBase());
 
         $context->setThemePrimary('lime');
         self::assertEquals('lime', $context->getThemePrimary());

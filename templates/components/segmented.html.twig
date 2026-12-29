@@ -1,0 +1,118 @@
+{# @see https://preview.tabler.io/segmented-control.html #}
+{% macro segmented_control(items, options = {}) %}
+    {% import '@Tabler/includes/utils.html.twig' as utils %}
+
+    {# Options #}
+    {% set _name = options.name ?? '' %}
+    {% set _size = options.size ?? '' %}
+    {% set _vertical = (options.vertical ?? false) is same as true %}
+    {% set _fullWidth = (options.fullWidth ?? false) is same as true %}
+    {% set _iconOnly = (options.iconOnly ?? false) is same as true %}
+    {% set _extraClass = options.extraClass ?? '' %}
+    {% set _attr = options.attr ?? {} %}
+
+    {# Rendered as radio inputs (with name), as links (any item has a href) or as tabs #}
+    {% set _type = _name is not empty ? 'radio' : 'tab' %}
+    {% if _type is same as 'tab' %}
+        {% for item in items %}
+            {% if item.href is defined %}
+                {% set _type = 'link' %}
+            {% endif %}
+        {% endfor %}
+    {% endif %}
+
+    {% set classes = ['nav', 'nav-segmented'] %}
+
+    {# vertical #}
+    {% if _vertical %}
+        {% set classes = classes|merge(['nav-segmented-vertical']) %}
+    {% endif %}
+
+    {# size: sm, lg #}
+    {% if _size is not empty %}
+        {% set classes = classes|merge(['nav-' ~ _size]) %}
+    {% endif %}
+
+    {# fullWidth #}
+    {% if _fullWidth %}
+        {% set classes = classes|merge(['w-100']) %}
+    {% endif %}
+
+    {# extraClass #}
+    {% if _extraClass is not empty %}
+        {% set classes = classes|merge([_extraClass]) %}
+    {% endif %}
+
+    {% set _idPrefix = tabler_unique_id('segmented_') %}
+
+    <nav class="{{ classes|join(' ') }}"
+        {%- if _type is same as 'tab' %} role="tablist"{% if _vertical %} aria-orientation="vertical"{% endif %}{% endif %}
+        {{- utils.attr_to_html(_attr) }}>
+        {% for item in items %}
+
+            {# Item #}
+            {% set _item_id = item.id ?? (_idPrefix ~ '_' ~ loop.index) %}
+            {% set _item_title = item.title ?? '' %}
+            {% set _item_icon = item.icon ?? '' %}
+            {% set _item_raw = (item.raw ?? false) is same as true %}
+            {% set _item_active = (item.active ?? false) is same as true %}
+            {% set _item_disabled = (item.disabled ?? false) is same as true %}
+            {% set _item_extraClass = item.extraClass ?? '' %}
+            {% set _item_attr = item.attr ?? {} %}
+
+            {# An icon needs a text alternative, if the title is not visible #}
+            {% set _item_label = _iconOnly and _item_icon is not empty ? _item_title : '' %}
+
+            {% set _item_content %}
+                {%- if _item_icon is not empty -%}
+                    {#- Tabler only scales the box of the icon (SVG), icon fonts need the font-size as well -#}
+                    <i class="{{ _item_icon|tabler_icon(true) }} nav-link-icon" style="font-size: var(--tblr-nav-link-icon-size)" aria-hidden="true"></i>
+                {%- endif -%}
+                {%- if _item_label is empty -%}
+                    {% if _item_raw %}{{ _item_title|raw }}{% else %}{{ _item_title }}{% endif %}
+                {%- endif -%}
+            {% endset %}
+
+            {% set _item_classes = ['nav-link'] %}
+            {# the state of a radio is taken from its input #}
+            {% if _item_active and _type is not same as 'radio' %}
+                {% set _item_classes = _item_classes|merge(['active']) %}
+            {% endif %}
+            {% if _item_disabled and _type is not same as 'radio' %}
+                {% set _item_classes = _item_classes|merge(['disabled']) %}
+            {% endif %}
+            {% if _item_extraClass is not empty %}
+                {% set _item_classes = _item_classes|merge([_item_extraClass]) %}
+            {% endif %}
+            {% set _item_class = _item_classes|join(' ') %}
+
+            {% if _type is same as 'radio' %}
+                <input type="radio" class="nav-link-input" name="{{ _name }}" id="{{ _item_id }}" value="{{ item.value ?? loop.index }}"
+                    {%- if _item_active %} checked{% endif %}
+                    {%- if _item_disabled %} disabled{% endif %}
+                    {%- if _item_label is not empty %} aria-label="{{ _item_label }}"{% endif %}
+                    {{- utils.attr_to_html(_item_attr) }}>
+                <label for="{{ _item_id }}" class="{{ _item_class }}"
+                    {%- if _item_label is not empty %} title="{{ _item_label }}"{% endif %}>
+                    {{- _item_content -}}
+                </label>
+            {% elseif _type is same as 'link' %}
+                <a id="{{ _item_id }}" class="{{ _item_class }}"
+                    {%- if _item_disabled %} role="link" aria-disabled="true"{% else %} href="{{ item.href ?? '#' }}"{% endif %}
+                    {%- if _item_active %} aria-current="page"{% endif %}
+                    {%- if _item_label is not empty %} aria-label="{{ _item_label }}" title="{{ _item_label }}"{% endif %}
+                    {{- utils.attr_to_html(_item_attr) }}>
+                    {{- _item_content -}}
+                </a>
+            {% else %}
+                <button type="button" id="{{ _item_id }}" class="{{ _item_class }}" role="tab" data-bs-toggle="tab"
+                    {%- if item.target is defined %} data-bs-target="{{ item.target }}"{% endif %} aria-selected="{{ _item_active ? 'true' : 'false' }}"
+                    {%- if _item_disabled %} aria-disabled="true"{% endif %}
+                    {%- if _item_label is not empty %} aria-label="{{ _item_label }}" title="{{ _item_label }}"{% endif %}
+                    {{- utils.attr_to_html(_item_attr) }}>
+                    {{- _item_content -}}
+                </button>
+            {% endif %}
+        {% endfor %}
+    </nav>
+{% endmacro %}
