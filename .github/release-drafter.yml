@@ -16,7 +16,7 @@ exclude-labels:
     - 'Question'
 exclude-contributors:
     - 'dependabot'
-change-template: '- $TITLE (#$NUMBER)'
+change-template: '- $CHANGE_TITLE ($CHANGE_REFERENCE)'
 change-title-escapes: '\<*_&`#@'
 version-resolver:
     minor:
