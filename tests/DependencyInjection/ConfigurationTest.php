@@ -43,6 +43,16 @@ class ConfigurationTest extends TestCase
         $this->assertEquals($config['tabler'], $processedConfig);
     }
 
+    public function testMistThemeBase(): void
+    {
+        $config = $this->getDefaultConfig();
+        $config['tabler']['options']['theme_base'] = 'mist';
+
+        $node = (new Configuration())->getConfigTreeBuilder()->buildTree();
+
+        $this->assertEquals($config['tabler'], (new Processor())->process($node, $config));
+    }
+
     /**
      * @return array<string, array<string, array<string, mixed>>>
      */

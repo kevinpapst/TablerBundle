@@ -165,7 +165,7 @@ class Configuration implements ConfigurationInterface
                     ->defaultValue('https://placehold.co/1000')
                 ->end()
                 ->enumNode('theme_base')
-                    ->values(['slate', 'gray', 'zinc', 'neutral', 'stone'])
+                    ->values(['slate', 'gray', 'zinc', 'neutral', 'stone', 'mist'])
                     ->defaultValue('gray')
                 ->end()
                 ->enumNode('theme_radius')

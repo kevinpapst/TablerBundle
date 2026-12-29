@@ -32,6 +32,8 @@ To get some of the previous defaults back, add this to a stylesheet that is load
 }
 ```
 
+**New option value**: `theme_base` supports `mist`, a gray with a slight green-blue tint.
+
 **Layout**: [templates/layout_vertical.html.twig](templates/layout_vertical.html.twig) adds `data-bs-navbar-position="combined"` to the `<html>` tag if `navbar_condensed` is `false`.
 If you copied that template, you have to add the attribute as well, otherwise the sidebar is hidden.
 
