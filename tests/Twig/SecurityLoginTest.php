@@ -46,6 +46,15 @@ class SecurityLoginTest extends TestCase
         self::assertStringNotContainsString('autocomplete="off"', $html);
     }
 
+    public function testPasswordToggleIsTheLastChildOfTheInputGroup(): void
+    {
+        $html = $this->renderLoginForm('@Tabler/security.html.twig');
+
+        // Tabler draws a line between input and toggle, if any other element follows the toggle
+        self::assertMatchesRegularExpression('#<div class="input-group input-group-flat">.*<span class="input-group-text">\s*<a.*</a>\s*</span>\s*</div>#s', $html);
+        self::assertStringContainsString('function toggleShowPasswordInput()', $html);
+    }
+
     public function testUsernameBlockCanBeOverridden(): void
     {
         $html = $this->renderLoginForm('username.html.twig');

@@ -1,5 +1,50 @@
 # Changelog
 
+## 2.6
+
+### Updated Tabler from 1.4 to 1.8
+
+The bundled assets are now based on `@tabler/core` 1.8. Templates that extend the bundle keep working, but your pages will look different.
+The official upgrade guides list all details: [1.5](https://docs.tabler.io/ui/getting-started/upgrade/1-5), [1.6](https://docs.tabler.io/ui/getting-started/upgrade/1-6), [1.7](https://docs.tabler.io/ui/getting-started/upgrade/1-7) and [1.8](https://docs.tabler.io/ui/getting-started/upgrade/1-8).
+
+**Browser support**: the minimum versions are now Chrome/Edge 123, Firefox 128 and Safari 17.5.
+
+**Visual changes** you should check in your application:
+
+- Avatars are round by default
+- The system font of the device is used, Inter is no longer part of the default font stack
+- The colors `azure`, `pink`, `red`, `orange`, `lime`, `green`, `teal`, `cyan`, `success`, `warning` and `danger` are darker
+- `<pre>` has a light background in light mode
+- Text badges in navbar links are shown next to the title, instead of floating above it
+
+To get some of the previous defaults back, add this to a stylesheet that is loaded after `tabler.css`:
+
+```css
+:root {
+    --tblr-font-sans-serif: "Inter Var", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+    --tblr-green: #2fb344;
+    --tblr-success: #2fb344;
+    --tblr-warning: #f59f00;
+}
+
+.avatar {
+    --tblr-avatar-border-radius: var(--tblr-border-radius);
+}
+```
+
+**Layout**: [templates/layout_vertical.html.twig](templates/layout_vertical.html.twig) adds `data-bs-navbar-position="combined"` to the `<html>` tag if `navbar_condensed` is `false`.
+If you copied that template, you have to add the attribute as well, otherwise the sidebar is hidden.
+
+**Custom CSS and Sass**:
+
+- The variables `--tblr-link-color-rgb` and `--tblr-link-hover-color-rgb` were removed. All other `--tblr-*-rgb` variables are deprecated, use `color-mix()` instead
+- If you compile Tabler from its Sass sources, you need `@use ... with ()` and an additional PostCSS step, see [customize](docs/customize.md)
+- If you load ApexCharts in your application, update it to version 7
+
+### Fixes
+
+- [templates/fullpage.html.twig](templates/fullpage.html.twig) can be used without defining the block `title` or `page_title`
+
 ## 2.5
 
 ### Security forms allow saved credentials
